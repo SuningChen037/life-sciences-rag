@@ -1,0 +1,62 @@
+{
+  "faithfulness": [
+    0.8260869565217391,
+    1.0,
+    0.6666666666666666,
+    1.0,
+    0.875
+  ],
+  "answer_relevancy": [
+    0.9540934125092418,
+    0.0,
+    0.0,
+    0.9999999999997722,
+    0.0
+  ],
+  "llm_context_precision_without_reference": [
+    0.49999999995,
+    0.0,
+    0.0,
+    0.99999999995,
+    0.9999999999
+  ],
+  "questions": [
+    "What are the main classes of medications used to treat type 2 diabetes?",
+    "How does insulin therapy work for diabetes management?",
+    "What are the side effects of metformin?",
+    "What lifestyle changes are recommended alongside diabetes medication?",
+    "How is blood glucose monitoring used in diabetes treatment?"
+  ],
+  "per_question": [
+    {
+      "user_input": "What are the main classes of medications used to treat type 2 diabetes?",
+      "faithfulness": 0.8260869565217391,
+      "answer_relevancy": 0.9540934125092418,
+      "llm_context_precision_without_reference": 0.49999999995
+    },
+    {
+      "user_input": "How does insulin therapy work for diabetes management?",
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.0,
+      "llm_context_precision_without_reference": 0.0
+    },
+    {
+      "user_input": "What are the side effects of metformin?",
+      "faithfulness": 0.6666666666666666,
+      "answer_relevancy": 0.0,
+      "llm_context_precision_without_reference": 0.0
+    },
+    {
+      "user_input": "What lifestyle changes are recommended alongside diabetes medication?",
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9999999999997722,
+      "llm_context_precision_without_reference": 0.99999999995
+    },
+    {
+      "user_input": "How is blood glucose monitoring used in diabetes treatment?",
+      "faithfulness": 0.875,
+      "answer_relevancy": 0.0,
+      "llm_context_precision_without_reference": 0.9999999999
+    }
+  ]
+}

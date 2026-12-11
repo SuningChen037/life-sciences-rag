@@ -1,0 +1,27 @@
+# API keys & secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Vector database
+chroma_db/
+chroma/
+*.sqlite3
+
+# Model cache
+.cache/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+
+# Logs
+*.log
